@@ -33,17 +33,40 @@
   padding: 20px;
   text-decoration: none;
   color: inherit;
+
+  /* Cập nhật hiệu ứng chuẩn Apple (Glassmorphism) */
+  background: rgba(255, 255, 255, 0.05) !important; /* Nền cực kỳ trong suốt (thử 0.2 - 0.4 nếu web bạn nền sáng) */
+  backdrop-filter: blur(24px) saturate(180%) !important;  /* Blur mạnh và làm màu nền phía sau rực rỡ hơn - "vũ khí bí mật" của iOS */
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important; /* Bắt buộc để chạy mượt trên Safari/iOS */
+  border: 1px solid rgba(255, 255, 255, 0.15) !important; /* Viền sáng mỏng tạo cảm giác độ dày của kính */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1) !important;
 }
 
 .linkCard {
   transition: all var(--transition-fast);
+
+  
+  /* Cập nhật hiệu ứng chuẩn Apple (Glassmorphism) */
+  background: rgba(255, 255, 255, 0.05) !important; /* Nền cực kỳ trong suốt (thử 0.2 - 0.4 nếu web bạn nền sáng) */
+  backdrop-filter: blur(24px) saturate(180%) !important;  /* Blur mạnh và làm màu nền phía sau rực rỡ hơn - "vũ khí bí mật" của iOS */
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important; /* Bắt buộc để chạy mượt trên Safari/iOS */
+  border: 1px solid rgba(255, 255, 255, 0.15) !important; /* Viền sáng mỏng tạo cảm giác độ dày của kính */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1) !important;
 }
 .linkCard:hover {
   border-color: var(--accent);
   background: var(--accent-light);
   transform: translateX(4px);
 }
-.linkCard:hover .contactIcon { background: var(--accent); color: #fff; }
+.linkCard:hover .contactIcon { background: var(--accent); color: #fff; 
+
+  /* Cập nhật hiệu ứng chuẩn Apple (Glassmorphism) */
+  background: rgba(255, 255, 255, 0.05) !important; /* Nền cực kỳ trong suốt (thử 0.2 - 0.4 nếu web bạn nền sáng) */
+  backdrop-filter: blur(24px) saturate(180%) !important;  /* Blur mạnh và làm màu nền phía sau rực rỡ hơn - "vũ khí bí mật" của iOS */
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important; /* Bắt buộc để chạy mượt trên Safari/iOS */
+  border: 1px solid rgba(255, 255, 255, 0.15) !important; /* Viền sáng mỏng tạo cảm giác độ dày của kính */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1) !important;
+}
 
 .contactIcon {
   display: flex;
@@ -56,6 +79,14 @@
   color: var(--accent);
   flex-shrink: 0;
   transition: all var(--transition-fast);
+
+  
+  /* Cập nhật hiệu ứng chuẩn Apple (Glassmorphism) */
+  background: rgba(255, 255, 255, 0.05) !important; /* Nền cực kỳ trong suốt (thử 0.2 - 0.4 nếu web bạn nền sáng) */
+  backdrop-filter: blur(24px) saturate(180%) !important;  /* Blur mạnh và làm màu nền phía sau rực rỡ hơn - "vũ khí bí mật" của iOS */
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important; /* Bắt buộc để chạy mượt trên Safari/iOS */
+  border: 1px solid rgba(255, 255, 255, 0.15) !important; /* Viền sáng mỏng tạo cảm giác độ dày của kính */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1) !important;
 }
 
 .contactInfo {

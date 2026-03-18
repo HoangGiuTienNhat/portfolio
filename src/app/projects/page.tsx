@@ -103,15 +103,23 @@ export default function ProjectsPage() {
                                     ))}
                                 </div>
 
-                                {/* GitHub CTA */}
-                                <a
-                                    href={project.github}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className={`btn-secondary ${styles.githubBtn}`}
-                                >
-                                    <Github size={15} /> View on GitHub <ExternalLink size={13} />
-                                </a>
+                                {/* CTAs */}
+                                <div className={styles.ctaGroup}>
+                                    <Link
+                                        href={`/projects/${project.id}`}
+                                        className="btn-primary"
+                                    >
+                                        View Details →
+                                    </Link>
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={`btn-secondary ${styles.githubBtn}`}
+                                    >
+                                        <Github size={15} /> GitHub
+                                    </a>
+                                </div>
                             </div>
                         </motion.article>
                     ))}

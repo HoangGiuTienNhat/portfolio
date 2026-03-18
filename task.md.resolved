@@ -1,0 +1,31 @@
+# Portfolio Phase 2 Enhancements
+
+## Image Updates
+- [ ] Fix avatar: use `/images/avata.png` (local) with proper Next.js Image path
+- [ ] Fix all project images: use `/images/im1.png` as placeholder
+- [ ] Fix [next.config.ts](file:///e:/work/portfolio/next.config.ts) to not require remote patterns for local images
+
+## Project Detail Pages
+- [ ] Create `src/app/projects/[id]/page.tsx` dynamic route
+- [ ] Create `src/app/projects/[id]/page.module.css`
+- [ ] Add detailed project data (deploy URLs, tech stack details, how to run)
+- [ ] Add placeholder image gallery per project (using im1.png)
+- [ ] Make project cards on /projects page clickable (link to detail)
+
+## Skills Page — Tech Logos
+- [ ] Create SVG logos (or use CDN) for all skill items
+- [ ] Redesign skills grid to show logo above label in each chip
+- [ ] Update [skills/page.tsx](file:///e:/work/portfolio/src/app/skills/page.tsx) and CSS
+
+## Home Page — CV Section + More Animations
+- [ ] Add scrollable CV-like section below hero (Experience Timeline, Education, etc.)
+- [ ] Add scroll-triggered animations with Framer Motion
+- [ ] Make home page longer and more engaging
+
+## Background Animations  
+- [ ] Create `AnimatedBackground` component with thin SVG wavy lines
+- [ ] Lines animate on scroll (parallax/wave effect)
+- [ ] Subtle, elegant — does not interfere with content
+
+## README
+- [ ] Create comprehensive `README.md` in project root

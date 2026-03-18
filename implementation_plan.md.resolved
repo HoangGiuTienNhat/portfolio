@@ -1,0 +1,112 @@
+# Portfolio Website - Hoang Giu Tien Nhat
+
+A professional portfolio website extracting content from the CV, built with **Next.js 14 + TypeScript**. Styled with an Apple/iOS aesthetic: SF Pro-inspired typography, frosted glass blur effects, smooth transitions, and a minimal dark/light system.
+
+---
+
+## Proposed Changes
+
+### Tech Stack
+- **Next.js 14** (App Router)
+- **TypeScript**
+- **CSS Modules** + CSS custom properties for theming
+- **Framer Motion** – animations and page transitions
+- **Lucide React** – icon set
+
+---
+
+### Project Structure
+
+```
+e:/work/portfolio/
+├── public/
+│   └── images/
+│       ├── profile-placeholder.jpg
+│       ├── project-tutorhub.jpg
+│       ├── project-bksharing.jpg
+│       ├── project-electrotech.jpg
+│       └── project-teleshare.jpg
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx          # Root layout (ThemeProvider + Navbar + Footer)
+│   │   ├── page.tsx            # / → Home/Hero
+│   │   ├── about/page.tsx      # /about
+│   │   ├── skills/page.tsx     # /skills
+│   │   ├── projects/page.tsx   # /projects
+│   │   ├── contact/page.tsx    # /contact
+│   │   └── globals.css         # CSS variables, reset, base styles
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.tsx      # Top-center floating nav, 5 icons + labels
+│   │   │   └── Footer.tsx
+│   │   ├── ui/
+│   │   │   ├── ThemeToggle.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   └── SectionHeader.tsx
+│   │   └── sections/
+│   │       ├── HeroSection.tsx
+│   │       ├── SkillsGrid.tsx
+│   │       └── ProjectCard.tsx
+│   ├── context/
+│   │   └── ThemeContext.tsx    # Dark/light mode state
+│   ├── data/
+│   │   └── portfolio.ts        # All CV data as typed constants
+│   └── styles/
+│       ├── variables.css       # Design tokens (colors, spacing, radius)
+│       └── animations.css      # Keyframes
+```
+
+---
+
+### Pages (5 Pages)
+
+| # | Route | Description |
+|---|-------|-------------|
+| 1 | `/` | **Home** — Hero with name, title, tagline, 2 CTAs |
+| 2 | `/about` | **About** — Objective, Education, Additional Info |
+| 3 | `/skills` | **Skills** — Language/Framework/Cloud/Tools grids with icons |
+| 4 | `/projects` | **Projects** — 4 project cards with images, tech tags, GitHub links |
+| 5 | `/contact` | **Contact** — Email, GitHub, LinkedIn, location |
+
+---
+
+### Navbar Design (Apple-style)
+- **Position:** Fixed, top-center (pill-shaped frosted glass container)
+- **Content:** 5 icons + labels for each page (Home, About, Skills, Projects, Contact)
+- **Behavior:** Active state highlight, hover scale, smooth underline indicator
+- **Mobile:** Collapses to hamburger menu → slide-down sheet
+
+---
+
+### Dark / Light Mode
+- Implemented via CSS custom properties on `[data-theme="dark"]` / `[data-theme="light"]`
+- Toggle stored in `localStorage` and respects `prefers-color-scheme` on first visit
+- Smooth transition via `transition: background 0.3s, color 0.3s` on `:root`
+- ThemeContext provides `theme` + `toggleTheme` to all components
+
+---
+
+### Image Placeholders
+All placeholder images from `https://picsum.photos` with appropriate seeds:
+- **Profile:** `https://picsum.photos/seed/profile/400/400`
+- **TutorHub:** `https://picsum.photos/seed/tutorhub/800/450`
+- **BK Sharing:** `https://picsum.photos/seed/bksharing/800/450`
+- **ElectroTech:** `https://picsum.photos/seed/electrotech/800/450`
+- **TeleShare:** `https://picsum.photos/seed/teleshare/800/450`
+
+> **Note:** These placeholder URLs will be hardcoded in the `data/portfolio.ts` file. The real images can be placed in `public/images/` and paths updated later.
+
+---
+
+## Verification Plan
+
+### Automated
+- `npm run build` — must complete with zero TypeScript errors
+
+### Browser Testing (via browser subagent)
+1. Start dev server: `npm run dev`
+2. Navigate to `http://localhost:3000` and verify each of the 5 pages loads
+3. Toggle dark/light mode — verify all elements switch correctly
+4. Resize window to 375px width — verify mobile navbar and responsive layout
+5. Check all GitHub links point correctly

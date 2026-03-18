@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Code, Layers, Cloud, Wrench, ArrowLeft } from 'lucide-react';
 import { skills, SkillCategory } from '@/data/portfolio';
 import styles from './page.module.css';
@@ -57,7 +58,25 @@ export default function SkillsPage() {
                                 </div>
                                 <div className={styles.items}>
                                     {cat.items.map((item) => (
-                                        <span key={item} className={`badge ${styles.item}`}>{item}</span>
+                                        <motion.div
+                                            key={item.name}
+                                            className={styles.skillItem}
+                                            whileHover={{ scale: 1.05 }}
+                                            transition={{ duration: 0.2 }}
+                                        >
+                                            <div className={styles.logoContainer}>
+                                                <img
+                                                    src={item.logo}
+                                                    alt={`${item.name} logo`}
+                                                    className={styles.logo}
+                                                    onError={(e) => {
+                                                        const target = e.target as HTMLImageElement;
+                                                        target.style.display = 'none';
+                                                    }}
+                                                />
+                                            </div>
+                                            <span className={styles.skillName}>{item.name}</span>
+                                        </motion.div>
                                     ))}
                                 </div>
                             </motion.section>

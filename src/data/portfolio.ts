@@ -24,7 +24,7 @@ export const education = {
   school: "Ho Chi Minh University of Technology (VNU-HCM)",
   degree: "Bachelor of Computer Science",
   period: "Aug 2023 – Oct 2027",
-  gpa: "3.4 / 4.0",
+  gpa: "3.4",
 };
 
 export interface SkillCategory {
@@ -129,11 +129,11 @@ export const projects: Project[] = [
     github: "https://github.com/HoangGiuTienNhat/CNPM",
     liveUrl: "https://cnpm-psi.vercel.app/",
     // Replace with real screenshot: public/images/project-tutorhub.jpg
-    imageUrl: "/images/im1.png",
+    imageUrl: "/images/img1.png",
     gallery: [
-      { src: "/images/im1.png", alt: "TutorHub dashboard", caption: "Student dashboard — search and explore tutors" },
-      { src: "/images/im1.png", alt: "TutorHub scheduling", caption: "Automated scheduling and session management" },
-      { src: "/images/im1.png", alt: "TutorHub AI recommendation", caption: "AI-powered personalized study path recommendation" },
+      { src: "/images/img1.png", alt: "TutorHub dashboard", caption: "Student dashboard — search and explore tutors" },
+      { src: "/images/img1.png", alt: "TutorHub scheduling", caption: "Automated scheduling and session management" },
+      { src: "/images/img1.png", alt: "TutorHub AI recommendation", caption: "AI-powered personalized study path recommendation" },
     ],
     overview: "A centralized mentoring platform connecting students with tutors, with an AI recommendation engine for personalized study paths.",
     description: [
@@ -171,11 +171,11 @@ export const projects: Project[] = [
     period: "Sep 2025 – Jan 2026",
     github: "https://github.com/HoangGiuTienNhat/BK_Sharing",
     // Replace with real screenshot: public/images/project-bksharing.jpg
-    imageUrl: "/images/im1.png",
+    imageUrl: "/images/img1.png",
     gallery: [
-      { src: "/images/im1.png", alt: "BK Sharing homepage", caption: "Document browsing with category filtering" },
-      { src: "/images/im1.png", alt: "BK Sharing upload", caption: "Document upload with tagging and metadata" },
-      { src: "/images/im1.png", alt: "BK Sharing search", caption: "Full-text search across all documents" },
+      { src: "/images/img1.png", alt: "BK Sharing homepage", caption: "Document browsing with category filtering" },
+      { src: "/images/img1.png", alt: "BK Sharing upload", caption: "Document upload with tagging and metadata" },
+      { src: "/images/img1.png", alt: "BK Sharing search", caption: "Full-text search across all documents" },
     ],
     overview: "A platform for students to upload, search, and download academic materials with cloud storage integration via Supabase.",
     description: [
@@ -210,11 +210,11 @@ export const projects: Project[] = [
     period: "Sep 2025 – Dec 2025",
     github: "https://github.com/HoangGiuTienNhat/techstore",
     // Replace with real screenshot: public/images/project-electrotech.jpg
-    imageUrl: "/images/im1.png",
+    imageUrl: "/images/img1.png",
     gallery: [
-      { src: "/images/im1.png", alt: "ElectroTech storefront", caption: "Customer-facing storefront with product catalog" },
-      { src: "/images/im1.png", alt: "ElectroTech admin dashboard", caption: "Admin dashboard with CRUD management" },
-      { src: "/images/im1.png", alt: "ElectroTech product filtering", caption: "Multi-criteria product filtering with pagination" },
+      { src: "/images/img1.png", alt: "ElectroTech storefront", caption: "Customer-facing storefront with product catalog" },
+      { src: "/images/img1.png", alt: "ElectroTech admin dashboard", caption: "Admin dashboard with CRUD management" },
+      { src: "/images/img1.png", alt: "ElectroTech product filtering", caption: "Multi-criteria product filtering with pagination" },
     ],
     overview: "A full-stack B2C e-commerce platform for electronic devices, featuring a customer storefront and a comprehensive admin dashboard.",
     description: [
@@ -250,11 +250,11 @@ export const projects: Project[] = [
     period: "Sep 2025 – Dec 2025",
     github: "https://github.com/HoangGiuTienNhat/dath-tele",
     // Replace with real screenshot: public/images/project-teleshare.jpg
-    imageUrl: "/images/im1.png",
+    imageUrl: "/images/img1.png",
     gallery: [
-      { src: "/images/im1.png", alt: "TeleShare API docs", caption: "Swagger/OpenAPI documentation for all endpoints" },
-      { src: "/images/im1.png", alt: "TeleShare architecture", caption: "System architecture with MinIO and Telegram Auth" },
-      { src: "/images/im1.png", alt: "TeleShare file sharing", caption: "Secure share link generation with expiry policies" },
+      { src: "/images/img1.png", alt: "TeleShare API docs", caption: "Swagger/OpenAPI documentation for all endpoints" },
+      { src: "/images/img1.png", alt: "TeleShare architecture", caption: "System architecture with MinIO and Telegram Auth" },
+      { src: "/images/img1.png", alt: "TeleShare file sharing", caption: "Secure share link generation with expiry policies" },
     ],
     overview: "A Go-based backend for secure file sharing via Telegram, with MinIO object storage, JWT auth, and password-protected expiring links.",
     description: [
